@@ -1,0 +1,62 @@
+sku,nombre_producto,categoria,subcategoria,precio_lista,costo_unitario,marca_propia
+P0001,Arroz grado 2 1kg,Abarrotes,Arroz y legumbres,1590,1220,No
+P0002,Fideos spaghetti 400g,Abarrotes,Pastas,990,790,Sí
+P0003,Aceite maravilla 1L,abarrotes,Aceites,$2.890,2150,No
+P0004,Azúcar 1kg,ABARROTES,Endulzantes,1390,1150,No
+P0005,Lentejas 1kg,ABARROTES,Arroz y legumbres,2490,2010,No
+P0006,Harina sin polvos 1kg,Abarrotes,Harinas,1290,1010,No
+P0007,Salsa de tomate 200g,Abarrotes,Salsas,$650,510,No
+P0008,Atún en agua 160g,Abarrotes,Conservas,1890,1510,No
+P0009,Café instantáneo 170g,Abarrotes,Café y té,$5.490,43000,No
+P0010,Té 100 bolsitas,Abarrotes,Café y té,2690,2110,No
+P0011,Bebida cola 3L,Bebidas,Gaseosas,$3.290,2760,No
+P0012,Bebida cola 1.5L,Bebidas,Gaseosas,$1.990,1660,Sí
+P0013,Agua mineral 1.6L,Bebidas,Aguas,990,810,No
+P0014,Jugo néctar durazno 1.5L,Bebidas,Jugos,1490,1220,Sí
+P0015,Cerveza lager six-pack,Bebidas,Cervezas,5990,,No
+P0016,Bebida isotónica 500ml,Bebidas,Funcionales,1190,960,No
+P0017,Agua con gas 1.6L,Bebidas ,Aguas,$1.090,880,No
+P0018,Vino tinto reserva 750ml,Bebidas,Vinos,4990,4160,No
+P0019,Leche entera 1L,LÁCTEOS,Leches,1150,960,Sí
+P0020,Leche descremada 1L,Lácteos,Leches,1190,960,Sí
+P0021,Yogurt batido 1L,LÁCTEOS,Yogurt,1990,1650,No
+P0022,Queso gauda laminado 250g,Lácteos,Quesos,3290,2820,No
+P0023,Mantequilla 250g,Lácteos,Mantequillas,2690,2240,No
+P0024,Yogurt individual 125g,LÁCTEOS,Yogurt,450,380,No
+P0025,Leche cultivada 1L,Lácteos,Leches,$1.790,1530,No
+P0026,Marraqueta (kg),Panadería,Pan,2290,1340,Sí
+P0027,Hallulla (kg),Panadería,Pan,2290,1200,Sí
+P0028,Pan amasado 6 un,Panaderia,Pan,1990,1140,Sí
+P0029,Empanada de pino,Panaderia,Elaborados,1990,1010,Sí
+P0030,Kuchen de manzana porción,Panadería,Pastelería,1490,810,Sí
+P0031,Pan integral molde,Panaderia,Pan envasado,2490,1270,Sí
+P0032,Berlín,Panadería,Pastelería,890,510,Sí
+P0033,Lomo vetado (kg),Carnes y Fiambres,Vacuno,13990,10780,No
+P0034,Plateada (kg),Carnes y Fiambres,Vacuno,10990,85600,No
+P0035,Pechuga de pollo (kg),Carnes y Fiambres,Aves,5990,4360,No
+P0036,Longaniza 1kg,Carnes & Fiambres,Embutidos,$5.490,4210,No
+P0037,Jamón pierna 250g,Carnes y Fiambres,Fiambres,2890,2130,Sí
+P0038,Costillar de cerdo (kg),Carnes y Fiambres,Cerdo,7490,5530,No
+P0039,Chorizo parrillero 1kg,Carnes y Fiambres,Embutidos,5990,4570,No
+P0040,Salame 150g,Carnes y Fiambres,Fiambres,2490,1920,No
+P0041,Palta hass (kg),Frutas y Verduras,Frutas,4290,,Sí
+P0042,Tomate (kg),Frutas y Verduras,Verduras,1590,990,No
+P0043,Plátano (kg),Frutas y Verduras,Frutas,1290,800,No
+P0044,Manzana roja (kg),Frutas y Verduras,Frutas,1490,1010,No
+P0045,Lechuga escarola,Frutas y Verduras,Verduras,990,650,No
+P0046,Papa malla 2kg,Frutas y Verduras,Verduras,1990,1310,No
+P0047,Cebolla (kg),Frutas y Verduras,Verduras,$990,690,No
+P0048,Limón (kg),Frutas y Verduras,Frutas,1890,1170,No
+P0049,Detergente líquido 3L,Limpieza,Lavado,$7.990,6180,Sí
+P0050,Papel higiénico 12 rollos,Limpieza y Hogar,Papeles,6490,5120,No
+P0051,Lavaloza 750ml,Limpieza y Hogar,Lavado,1790,1340,Sí
+P0052,Cloro 2L,Limpieza y Hogar,Desinfección,$1.490,1090,Sí
+P0053,Toalla de papel 3 rollos,Limpieza,Papeles,2990,,No
+P0054,Bolsas de basura 10un,Limpieza y Hogar,Hogar,1290,950,No
+P0055,Papas fritas 230g,Snacks y Dulces,Snacks salados,2490,1690,No
+P0056,Galletas de chocolate,Snacks y Dulces,Galletas,890,610,No
+P0057,Chocolate barra 150g,Snacks y Dulces,Chocolates,2190,1500,No
+P0058,Maní salado 200g,Snacks y Dulces,Snacks salados,1690,1180,No
+P0059,Helado 1L,Snacks y Dulces,Helados,$3.490,2520,No
+P0060,Caramelos surtidos 300g,Snacks y Dulces,Dulces,1990,1350,No
+P0022,Queso gauda laminado 250g,Lácteos,Quesos,3290,2820,No

@@ -1,0 +1,9 @@
+id_sucursal,nombre_sucursal,comuna,region,formato,fecha_apertura,superficie_m2
+1,Providencia Centro,Providencia,Metropolitana,Grande,2019-04-15,1350
+2,Ñuñoa Plaza,Ñuñoa,RM,Grande,03/08/2020,1.200 m2
+3,Santiago Centro,Santiago,Región Metropolitana,Express,2018-11-20,420
+4,Las Condes Apoquindo ,Las Condes,metropolitana,Express,10-05-2021,480 m2
+5,La Florida Vicuña Mackenna,La Florida,RM,grande,2022-03-01,1500
+6,Viña del Mar Libertad,Viña del Mar,Valparaíso,Grande,16/01/2023,1.100
+7,Valparaíso Cerro Alegre,Valparaíso,V Región,Express,2024-06-03,380
+8,Maipú Pajaritos,Maipú,Metropolitana,Express,2026-03-02,450
